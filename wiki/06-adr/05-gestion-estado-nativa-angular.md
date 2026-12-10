@@ -1,15 +1,16 @@
 ---
-title: 05. Gestionar estado en Angular con Signals y Query
+title: '05. Gestionar estado: Angular con Signals y Query'
 description: ''
 published: true
-date: '2026-12-10T23:40:22.365Z'
+date: '2026-12-10T23:47:59.982Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-10T03:25:01.762Z'
 ---
 
-# 05. Gestionar estado en Angular con Signals y Query
+# 05. Gestionar estado: Angular con Signals y Query
 
+## 05. Gestionar el estado en Angular usando Signals para estado global y Query para estado de servidor
 Fecha: 2026-12-09 · Estado: Aceptado
 
 ## Contexto
