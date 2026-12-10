@@ -2,7 +2,7 @@
 title: 10. Backend Java 17 y Spring Boot
 description: ''
 published: true
-date: '2026-12-10T19:44:29.536Z'
+date: '2026-12-10T23:32:00.991Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-10T19:03:15.623Z'
@@ -19,7 +19,7 @@ La plataforma Órbita necesita un backend como monolito modular que exponga una 
 Usaremos Java 17 y Spring Boot para implementar el backend monolito modular de Órbita, manteniéndonos fieles a lo definido en el documento de requisitos.
 
 ## Alternativas consideradas
-1. Otras pilas tecnológicas evaluadas - Descartadas porque el documento de requisitos define Java 17 y Spring Boot como el estándar acordado para el backend, y apegarse a él evita desviar el alcance, la estandarización del proyecto y los criterios del equipo por aprender sobre el backend durante el módulo.
+1. ASP.NET (C#) - Descartada porque el documento de requisitos define Java 17 y Spring Boot como el estándar acordado para el backend, y apegarse a él evita desviar el alcance, la estandarización del proyecto y los criterios del equipo por aprender sobre el backend durante el módulo.
 
 ## Consecuencias
 Ventajas: 
@@ -38,10 +38,9 @@ Desventajas:
 
 Puntuación de **1 (malo)** a **5 (excelente)** según las necesidades de Órbita (alineación con el documento de requisitos, soporte para monolito modular con API REST, seguridad JWT, persistencia relacional/outbox e integración con servicios/IA, y consistencia del equipo):
 
-| Criterio (peso) | Java 17 y Spring Boot | Otras pilas tecnológicas evaluadas |
+| Criterio (peso) | Java 17 y Spring Boot | ASP.NET (C#) |
 | :--- | :---: | :---: |
 | **Alineación con el documento de requisitos y alcance (40%)** | 5 | 2 |
 | **Soporte para API REST, seguridad JWT, persistencia/outbox e IA (30%)** | 5 | 4 |
 | **Consistencia estructural, estandarización y criterios del equipo (30%)** | 5 | 3 |
 | **Puntuación ponderada** | **5,00** | **2,90** |
-
