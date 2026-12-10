@@ -1,16 +1,14 @@
 ---
-title: >-
-  01. Construir el backend como un monolito modular organizado en capas por
-  módulo
+title: '01. Backend: Monolito Modular'
 description: ''
 published: true
-date: '2026-12-10T18:50:28.887Z'
+date: '2026-12-10T23:33:22.549Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-10T12:00:00.000Z'
 ---
 
-# 01. Construir el backend como un monolito modular organizado en capas por módulo
+# 01. Backend: Monolito Modular
 
 Fecha: 2026-12-10 · Estado: Aceptado
 
@@ -111,4 +109,3 @@ Puntuación de **1 (malo)** a **5 (excelente)** según las prioridades actuales 
 | **Velocidad de entrega en tiempo acotado (20%)** | 5 | 5 | 2 |
 | **Escalabilidad independiente por módulo (10%)** | 1 | 2 | 5 |
 | **Puntuación ponderada** | **3,85** | **4,45** | **2,75** |
-
