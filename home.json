@@ -1,0 +1,14 @@
+{
+  "title": "Órbita",
+  "description": "Lleva a la portada de la wiki",
+  "published": true,
+  "date": "2026-12-10T01:23:32.000Z",
+  "tags": [],
+  "editor": "redirect",
+  "dateCreated": "2026-12-10T01:23:32.000Z",
+  "content": {
+    "kind": "page",
+    "target": "/wiki/readme",
+    "showInterstitial": false
+  }
+}

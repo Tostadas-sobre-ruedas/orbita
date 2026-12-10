@@ -1,0 +1,48 @@
+# Wiki.js de la wiki de Órbita. Lee y escribe en el monorepo (ver LEEME.md en esta carpeta).
+name: orbita-wiki
+
+services:
+  wiki:
+    image: ghcr.io/requarks/wiki:3.9.0
+    depends_on:
+      db:
+        condition: service_healthy
+    # DB_PASS y la cuenta de administración (ADMIN_EMAIL, ADMIN_PASS) vienen de .env.public.
+    env_file: .env.public
+    environment:
+      DB_HOST: db
+      DB_PORT: 5432
+      DB_USER: wikijs
+      DB_NAME: wiki
+    ports:
+      - "127.0.0.1:${WIKI_PORT:-3200}:3000"
+    restart: unless-stopped
+    volumes:
+      - wikijs_datos:/wiki/data
+      # El monorepo de Órbita (la wiki es su carpeta wiki/), con escritura: Wiki.js toma los commits de main y empuja ahí los suyos.
+      - ../..:/repos/orbita
+
+  db:
+    image: postgres:18.6
+    # Configuración fija de Wiki.js: configuracion/aplicar.sh la aplica en cada arranque (ver LEEME.md).
+    init: true
+    entrypoint: ["/configuracion/arrancar.sh"]
+    command: ["postgres"]
+    # POSTGRES_PASSWORD viene de .env.public.
+    env_file: .env.public
+    environment:
+      POSTGRES_DB: wiki
+      POSTGRES_USER: wikijs
+    restart: unless-stopped
+    volumes:
+      - wikijs_db:/var/lib/postgresql
+      - ./configuracion:/configuracion:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U wikijs -d wiki"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  wikijs_datos:
+  wikijs_db:

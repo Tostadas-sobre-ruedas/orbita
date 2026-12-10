@@ -1,0 +1,27 @@
+{
+  "title": "05. Blog",
+  "description": "Portada de un blog: lista las entradas que cuelgan de ella",
+  "published": true,
+  "date": "2026-12-09T23:49:57.388Z",
+  "tags": [],
+  "editor": "blog",
+  "dateCreated": "2026-12-09T23:49:57.388Z",
+  "content": {
+    "layout": "cards",
+    "perPage": 10,
+    "sort": "newest",
+    "depth": 5,
+    "intro": "Un blog es una portada que lista, de la más nueva a la más vieja, las páginas que cuelgan de su carpeta. Cada entrada es una página normal; para escribir una nueva, crea una página dentro de esta carpeta.",
+    "show": {
+      "icon": true,
+      "description": true,
+      "author": true,
+      "date": true,
+      "tags": true
+    },
+    "sidebar": {
+      "tags": true,
+      "archive": true
+    }
+  }
+}

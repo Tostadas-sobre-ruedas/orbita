@@ -1,0 +1,14 @@
+{
+  "title": "06. Redirección",
+  "description": "Lleva a la página Markdown de las demos",
+  "published": true,
+  "date": "2026-12-10T00:05:37.637Z",
+  "tags": [],
+  "editor": "redirect",
+  "dateCreated": "2026-12-09T23:49:57.527Z",
+  "content": {
+    "kind": "page",
+    "target": "/wiki/05-demos-de-wikijs/01-pagina-markdown",
+    "showInterstitial": true
+  }
+}

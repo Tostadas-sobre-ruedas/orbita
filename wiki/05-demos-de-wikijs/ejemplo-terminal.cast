@@ -1,0 +1,10 @@
+{"version": 2, "width": 60, "height": 8, "timestamp": 1765300000}
+[0.5, "o", "$ "]
+[1.0, "o", "echo Hola"]
+[1.4, "o", "\r\n"]
+[1.5, "o", "Hola\r\n"]
+[2.2, "o", "$ "]
+[2.8, "o", "ls"]
+[3.1, "o", "\r\n"]
+[3.2, "o", "01-pagina-markdown.md  03-pagina-asciidoc.adoc\r\n"]
+[4.0, "o", "$ "]

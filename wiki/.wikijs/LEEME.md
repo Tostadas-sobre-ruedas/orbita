@@ -1,0 +1,62 @@
+# Wiki.js de la wiki de Órbita
+
+La wiki es la carpeta `wiki/` del monorepo de Órbita: cada página es un archivo `.md` y la rama `main` es la única fuente de verdad. Wiki.js 3 lee y escribe en el monorepo: su almacenamiento Git en modo *Sync* toma cada commit de `main` en menos de un minuto, con altas, cambios y borrados, y empuja a `main` un commit por cada página que se guarde o borre en Wiki.js. Wiki.js ignora esta carpeta (y todo lo que empiece por punto); las demás carpetas del monorepo no tienen páginas, así que no aparecen en la wiki. Como la raíz del repositorio es el monorepo, en Wiki.js las direcciones de las páginas empiezan por `/wiki` (por ejemplo, `/wiki/03-epics`). Wiki.js toma como portada (`/`) la página `home` de la raíz del repositorio: por eso la raíz del monorepo tiene `home.json`, una redirección a la portada de la wiki (`wiki/README.md`, que en Wiki.js es `/wiki/readme`).
+
+## Levantar
+
+Requisitos: Docker con Docker Compose y el puerto 3200 libre. Desde esta carpeta (`.wikijs/`):
+
+```
+docker compose up -d
+```
+
+- **Dirección:** http://localhost:3200
+- **Usuario:** admin@orbita.local
+- **Contraseña:** admin1234
+
+El contenedor monta el monorepo (dos carpetas arriba de esta) en `/repos/orbita`, con escritura.
+
+Para que Wiki.js pueda empujar a `main`, que es la rama que el monorepo tiene abierta, el repositorio acepta pushes sobre ella y actualiza los archivos en el acto. Es configuración local de Git, no viaja con el repositorio: hazlo una vez, en la raíz del monorepo, en cada copia que monte Wiki.js.
+
+```
+git config receive.denyCurrentBranch updateInstead
+```
+
+## Configuración
+
+Wiki.js guarda su configuración en su base de datos, no en el repositorio. La parte fija vive en `configuracion/`, que se monta en el contenedor de la base de datos: en cada arranque, `aplicar.sh` espera a que Wiki.js esté arriba (en una base nueva, a que cree sus tablas), aplica los `.sql` de la carpeta en orden y en una sola transacción, y le avisa a Wiki.js que recargue, sin reiniciarlo. Queda en el log del contenedor (`docker compose logs db`, líneas `configuracion-wikijs:`).
+
+- `01-sitio.sql`: título `Órbita`; *Storage → Configuration* sin *Add Locale Prefix*, con *Strip Leading H1 and Use as Page Title* y *Map README to Home*, y *Sync Interval* `1m`; en *General → Features*, desactivados *Allow Comments*, *Allow Live Notes*, *Glossary* y *Link Glossary Terms*: la wiki solo guarda lo que vive como archivo en este repositorio, y los comentarios, las notas en vivo y el glosario de Wiki.js solo se guardan en su base de datos. (El glosario de Órbita es una página de la wiki.)
+- `02-almacenamiento-git.sql`: destino *Git* activo, *Authentication Type* `Basic` (sin usuario ni contraseña), *Repository URI* `/repos/orbita`, *Branch* `main` y *Sync Direction* `Sync`.
+
+El idioma es el inglés por defecto de Wiki.js. Estos ajustes son fijos: si se cambian desde *Administration*, vuelven a estos valores en el siguiente arranque de la base de datos. Para cambiarlos de verdad, edita el `.sql` y reinicia la base (`docker compose restart db`). Solo pisan las claves que nombran; lo demás de la configuración no se toca.
+
+Lo que cambia con el contenido no está en `configuracion/` y se hace a mano en una instancia nueva:
+
+1. En **Administration → Storage → Git**, ejecuta **Force Sync** y después **Import Everything**: trae las páginas del repositorio.
+2. En el gestor de archivos, renombra cada carpeta con el título de su página índice (solo el título, no el nombre): Wiki.js no guarda los títulos de carpeta en el repositorio.
+3. En **Administration → Navigation**, abre el menú principal con *Edit Menu Items* y deja el orden de la portada: *Inicio*, *Negocio y dominio*, *Epics* y *Registro de decisiones*. Guarda: Wiki.js ordena el menú alfabéticamente.
+
+Si el equipo comparte el monorepo en un remoto (por ejemplo, GitHub), cada integrante clona ese remoto y levanta Wiki.js desde su clon; o se apunta *Repository URI* al remoto, con sus credenciales.
+
+## Editar
+
+Se puede editar de los dos lados; cada cambio termina como un commit en `main`.
+
+- **En el repositorio:** edita los `.md` de `wiki/` y haz commit en `main` (en un clon, `git pull` antes y `git push` después). Wiki.js lo toma en menos de un minuto.
+- **En Wiki.js:** al guardar, Wiki.js hace un commit con el nombre de quien editó y lo empuja en la siguiente sincronización (cada minuto). Le agrega al archivo un encabezado `---` con título y fechas.
+
+Reglas del modo *Sync*:
+
+- Si los dos lados cambiaron las mismas líneas, **gana el repositorio**: Wiki.js rebasa sus commits sobre `main` y, en las líneas en conflicto, se queda con lo que había en `main` (lo que no choca se conserva). La versión de Wiki.js sigue en el historial de la página.
+- Wiki.js **no empuja mientras esta copia tenga cambios sin commit** en archivos ya versionados (Git lo rechaza para no pisarlos). No se pierde nada: lo guardado en Wiki.js espera en cola y entra en la primera sincronización con la copia limpia. Si una edición de Wiki.js no aparece, revisa `git status`.
+- Las páginas y carpetas nuevas se crean en el repositorio, para respetar las reglas de nombres de [CONVENCIONES.md](CONVENCIONES.md).
+
+## Apagar
+
+```
+docker compose down      # apaga; conserva los datos
+docker compose down -v   # apaga y borra la base de datos de Wiki.js; el repositorio no se toca
+```
+
+Después de un `down -v`, la configuración fija se aplica sola al levantar; repite los pasos a mano de *Configuración*: las páginas vuelven desde el repositorio.

@@ -1,0 +1,368 @@
+---
+title: 03. Página AsciiDoc
+editor: asciidoc
+---
+
+= 03. Página AsciiDoc
+:toc:
+
+Esta página está escrita en *AsciiDoc*, otro lenguaje de marcado. Es más completo que Markdown y se usa en documentación técnica larga: tiene avisos, índice automático, tablas con celdas combinadas y listas de definiciones de serie. En el repositorio es un archivo `.adoc`. Esta página muestra *todo* lo que admite, en dos grupos: lo que se ve sin conexión a internet y lo que necesita conexión para mostrarse.
+
+== Sin conexión a internet
+
+Todo lo de este grupo lo dibuja la propia wiki: se ve igual con o sin internet y el contenido no sale del equipo.
+
+=== Texto
+
+Párrafo con *negrita*, _cursiva_, [.line-through]#tachado#, [.underline]#subrayado#, #resaltado#, H~2~O (subíndice), x^2^ (superíndice) y `código en línea`. +
+Este renglón empieza tras un salto de línea forzado con `+`.
+
+Enlaces: un link:/05-demos-de-wikijs/01-pagina-markdown[enlace a la página Markdown] y una dirección escrita tal cual, https://example.com, que se convierte sola en enlace.
+
+Nota al pie: una frase con nota al pie.footnote:[El texto de la nota al pie.]
+
+=== Listas
+
+* Elemento de una lista
+* Otro elemento
+** Uno anidado
+
+//-
+
+. Primer paso
+. Segundo paso
+
+//-
+
+* [x] Tarea hecha
+* [ ] Tarea pendiente
+
+//-
+
+Rúbrica:: Criterios y niveles con que se califica una entrega.
+Plan de ponderación:: Cuánto pesa cada tarea en la nota final.
+
+=== Tablas
+
+Una tabla con título y celdas combinadas (`2+|` une dos columnas, `.2+|` dos filas):
+
+.Quién califica y quién publica
+[cols="1,1,1", options="header"]
+|===
+|Rol |Califica |Publica
+
+|Profesor
+2+|Sí, las dos cosas
+
+.2+|Auxiliar
+|Sí
+|No
+
+|Solo en sus cursos
+|No
+|===
+
+Una tabla escrita como CSV:
+
+[%header,format=csv]
+,===
+Rol,Califica,Publica
+Profesor,Sí,Sí
+Estudiante,No,No
+,===
+
+=== Avisos
+
+NOTE: Un aviso informativo.
+
+TIP: Un consejo.
+
+IMPORTANT: Algo importante.
+
+WARNING: Una advertencia.
+
+CAUTION: Una precaución.
+
+Un aviso de varios párrafos:
+
+[NOTE]
+====
+Primer párrafo del aviso.
+
+Segundo párrafo del aviso.
+====
+
+=== Bloques de texto
+
+.Recuadro lateral
+****
+Un recuadro aparte, para información complementaria.
+****
+
+.Ejemplo
+====
+Un bloque de ejemplo, con su título.
+====
+
+[quote, Alguien del equipo]
+____
+Si no está en la wiki, todavía no está definido.
+____
+
+[verse, Poema de ejemplo]
+____
+Los versos
+    conservan sus saltos
+        y sus sangrías.
+____
+
+....
+Texto literal: se muestra tal cual, en letra de ancho fijo.
+....
+
+=== Código
+
+[source,python]
+----
+def promedio(notas):
+    return sum(notas) / len(notas)
+----
+
+=== Fórmulas
+
+Una fórmula en línea: latexmath:[\bar{x} = \frac{1}{n}\sum_{i=1}^{n} x_i].
+
+Una fórmula en bloque:
+
+[latexmath]
+++++
+\bar{x}_w = \frac{\sum_{i=1}^{n} w_i x_i}{\sum_{i=1}^{n} w_i}
+++++
+
+Otra con MathJax, que además escribe ecuaciones químicas:
+
+[block-mathjax]
+====
+[source,latex]
+----
+\ce{2H2 + O2 -> 2H2O}
+----
+====
+
+=== Diagrama
+
+[block-diagram, caption="Un diagrama escrito como texto dentro de la página"]
+====
+[source,mermaid]
+----
+flowchart LR
+  A["Borrador"] --> B{"¿Revisado?"}
+  B -->|"sí"| C["Publicado"]
+  B -->|"no"| A
+----
+====
+
+=== Organizar el contenido
+
+*Pestañas:*
+
+[block-tabs]
+====
+[block-tab, label="Profesor"]
+--
+Califica y publica las notas.
+--
+
+[block-tab, label="Estudiante"]
+--
+Ve sus propias notas una vez publicadas.
+--
+====
+
+*Pasos numerados:*
+
+[block-steps]
+====
+. Crear la tarea
++
+Con su fecha de entrega y su rúbrica.
+
+. Calificar las entregas
+
+. Publicar las notas
+====
+
+*Contenido oculto hasta hacer clic:*
+
+[block-spoiler, label="Ver la respuesta", hint="Clic para mostrar"]
+====
+La nota final es el promedio ponderado de las tareas.
+====
+
+*Ficha de datos al costado del texto:*
+
+[block-infobox, name="Tarea de ejemplo"]
+====
+[source,yaml]
+----
+Entrega: 15 de diciembre
+Peso: 20 %
+Rúbrica: Sí
+----
+====
+
+*Tarjetas con enlaces:*
+
+[block-links-grid]
+====
+[source,yaml]
+----
+- title: Página Markdown
+  url: /05-demos-de-wikijs/01-pagina-markdown
+  description: La misma muestra, escrita en Markdown.
+  color: blue
+- title: Recursos multimedia
+  url: /05-demos-de-wikijs/07-recursos-multimedia
+  description: Imágenes y archivos subidos a la wiki.
+  color: amber
+----
+====
+
+*Lista automática de las páginas de una carpeta:*
+
+[block-index, path="05-demos-de-wikijs", columns="2"]
+====
+====
+
+*Otra página insertada dentro de esta:*
+
+[block-include, path="05-demos-de-wikijs/02-pagina-visual", showTitle="true"]
+====
+====
+
+=== Dentro de una línea de texto
+
+* Etiqueta: block-badge:[Nuevo, color="positive"] block-badge:[Obsoleto, color="negative", variant="outline"]
+* Barra de progreso: block-progress:[7/10]
+* Atajo de teclado: block-kbd:[Ctrl+S]
+* Color con su muestra: block-color:[#1976d2]
+* Fecha en la zona horaria de quien lee: block-timestamp:[2026-12-15T13:00:00Z, format="datetime"]
+* Medida en las unidades de quien lee: block-unit:[10 km]
+
+=== Cuenta regresiva y código QR
+
+[block-countdown, date="2027-03-01T00:00:00Z", label="Inicio del próximo ciclo"]
+====
+====
+
+[block-qr-code, value="http://localhost:3200/05-demos-de-wikijs/03-pagina-asciidoc", caption="Lleva a esta página"]
+====
+====
+
+=== Archivos guardados en la wiki
+
+Imagen:
+
+image::/05-demos-de-wikijs/ejemplo-imagen.svg[Imagen de ejemplo]
+
+Galería (cada imagen se abre en grande al hacer clic):
+
+[block-gallery]
+====
+/05-demos-de-wikijs/ejemplo-imagen.svg
+/05-demos-de-wikijs/ejemplo-imagen-2.svg
+====
+
+Archivo para descargar: link:/05-demos-de-wikijs/ejemplo-adjunto.csv[Descargar el CSV de ejemplo]
+
+Visor de PDF:
+
+[block-pdf, src="/_files/05-demos-de-wikijs/ejemplo-documento.pdf", height="500"]
+====
+====
+
+NOTE: También existe un reproductor de video (bloque `media-player`), que solo acepta archivos MP4; esta demo no lo incluye porque no tiene un video de muestra.
+
+Grabación de una terminal:
+
+[block-asciinema, src="/_files/05-demos-de-wikijs/ejemplo-terminal.cast"]
+====
+====
+
+== Con conexión a internet
+
+WARNING: Estos contenidos se dibujan o se cargan desde un servicio de internet. Sin conexión aparecen vacíos, y el texto de los diagramas se envía a ese servicio para dibujarlo. Cada bloque admite indicar un servidor propio en lugar del público.
+
+=== Diagrama PlantUML
+
+[block-plantuml, caption="Se dibuja en el servidor público de PlantUML"]
+====
+[source,plantuml]
+----
+@startuml
+Profesor -> Wiki : publica las notas
+Wiki --> Estudiante : aviso de nota publicada
+@enduml
+----
+====
+
+=== Diagrama con Kroki
+
+Kroki dibuja unos treinta lenguajes de diagramas (Graphviz, D2, BPMN, C4, DBML, Vega, WaveDrom…); se elige con `type`.
+
+[block-kroki, type="graphviz", caption="Se dibuja en el servidor público de Kroki"]
+====
+[source,kroki]
+----
+digraph G {
+  rankdir=LR
+  Borrador -> Revisado -> Publicado
+}
+----
+====
+
+=== Diagrama de draw.io
+
+El dibujo se guarda como texto (XML) dentro de este archivo; para verlo y editarlo se usa el servicio de draw.io.
+
+[block-drawio, height="260", caption="Se muestra con el visor de diagrams.net"]
+====
+[source,xml]
+----
+<mxfile>
+  <diagram name="Página-1">
+    <mxGraphModel dx="800" dy="600" grid="1" gridSize="10" page="1" pageWidth="850" pageHeight="1100">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="Borrador" style="rounded=1;whiteSpace=wrap;fillColor=#fff2cc;" vertex="1" parent="1">
+          <mxGeometry x="40" y="60" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="Publicado" style="rounded=1;whiteSpace=wrap;fillColor=#d5e8d4;" vertex="1" parent="1">
+          <mxGeometry x="260" y="60" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="4" edge="1" parent="1" source="2" target="3" style="endArrow=classic;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
+----
+====
+
+=== Video de YouTube
+
+[block-youtube, url="https://www.youtube.com/watch?v=jNQXAC9IVRw", label="Primer video subido a YouTube"]
+====
+====
+
+=== Mapa
+
+[block-map, lat="-34.6037", lon="-58.3816", zoom="14", label="Obelisco de Buenos Aires"]
+====
+====
+
+=== Imágenes y enlaces de otros sitios
+
+Una imagen o un enlace que apunte a otra web solo se ve con conexión, por ejemplo un https://example.com[enlace a example.com].
