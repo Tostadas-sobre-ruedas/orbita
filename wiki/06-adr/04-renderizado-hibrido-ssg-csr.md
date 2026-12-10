@@ -1,16 +1,14 @@
 ---
-title: >-
-  04. Combinar SSG para la landing pública con CSR para login y vistas privadas
-  en Angular
+title: 04. Renderizado SSG y CSR
 description: ''
 published: true
-date: '2026-12-10T19:20:22.642Z'
+date: '2026-12-10T23:39:42.605Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-09T23:05:00.000Z'
 ---
 
-# 04. Combinar SSG para la landing pública con CSR para login y vistas privadas en Angular
+# 04. Renderizado SSG y CSR
 
 Fecha: 2026-12-09 · Estado: Aceptado
 
@@ -48,4 +46,3 @@ Puntuación de **1 (malo)** a **5 (excelente)** según las necesidades de Órbit
 | **Simplicidad y bajo costo sin servidor SSR extra (25%)** | 4 | 5 | 2 |
 | **Adecuación al modelo de acceso cerrado sin SEO privado (15%)** | 5 | 4 | 2 |
 | **Puntuación ponderada** | **4,75** | **3,95** | **2,90** |
-
