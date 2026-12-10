@@ -10,7 +10,7 @@ SET config = config
   || jsonb_build_object('storage', coalesce(config->'storage', '{}'::jsonb) || jsonb_build_object(
        'localePrefix', false,      -- Add Locale Prefix: no
        'stripLeadingH1', true,     -- Strip Leading H1 and Use as Page Title: sí
-       'mapReadmeToHome', true,    -- Map README to Home: sí
+       'mapReadmeToHome', false,   -- Map README to Home: no (la portada es home.json)
        'syncInterval', '1m'        -- Sync Interval: 1 minuto
      ))
   -- General → Features: la wiki solo guarda lo que vive como archivo en el repositorio,
