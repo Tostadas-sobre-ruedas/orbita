@@ -2,7 +2,7 @@
 title: 07. Diagramas de arquitectura Modelo C4
 description: ''
 published: true
-date: '2026-12-10T13:34:10.132Z'
+date: '2026-12-10T14:26:24.818Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-10T13:34:10.132Z'
@@ -10,7 +10,7 @@ dateCreated: '2026-12-10T13:34:10.132Z'
 
 # 07. Diagramas de arquitectura Modelo C4
 
-# 07. Diagramas de arquitectura Modelo C4
+# 07. C4
 
 Representación visual de la arquitectura de Órbita organizada por niveles de abstracción según el modelo C4 (Contexto, Contenedores, Componentes y Código).
 
