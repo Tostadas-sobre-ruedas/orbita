@@ -1,17 +1,16 @@
 ---
-title: >-
-  08. Desplegar Órbita en AWS utilizando contenedores gestionados y servicios
-  administrados
+title: '08. Despliegue: AWS'
 description: ''
 published: true
-date: '2026-12-10T19:27:17.402Z'
+date: '2026-12-10T23:43:24.271Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-10T04:20:00.000Z'
 ---
 
-# 08. Desplegar Órbita en AWS utilizando contenedores gestionados y servicios administrados
+# 08. Despliegue: AWS
 
+## 08. Desplegar Órbita en AWS utilizando contenedores gestionados y servicios administrados
 Fecha: 2026-12-10 · Estado: Aceptado
 
 ## Contexto
@@ -48,4 +47,3 @@ Puntuación de **1 (malo)** a **5 (excelente)** según las necesidades de Órbit
 | **Escalabilidad ante picos de tráfico previsibles (20%)** | 5 | 3 | 5 |
 | **Control de costos en el alcance actual (20%)** | 4 | 3 | 2 |
 | **Puntuación ponderada** | **4,50** | **3,00** | **2,90** |
-
