@@ -37,9 +37,9 @@ Un **ADR** (*Architecture Decision Record*, o Registro de Decisión de Arquitect
 
 | # | Decisión | Estado |
 |---|----------|--------|
-| 01 | Estilo de backend *(pendiente)* | — |
+| 01 | [Construir el backend como un monolito modular organizado en capas por módulo](06-adr/01-estilo-de-backend.md) | Aceptado |
 | 02 | [Definir REST como mecanismo de comunicación y establecer el procesamiento síncrono y asíncrono](06-adr/02-comunicacion.md) | Aceptado |
-| 03 | Persistencia *(pendiente)* | — |
+| 03 | [Persistir los datos en PostgreSQL con un esquema por módulo, JPA/Hibernate y migraciones con Flyway](06-adr/03-persistencia.md) | Aceptado |
 | 04 | [Combinar SSG para la landing pública con CSR para login y vistas privadas en Angular](06-adr/04-renderizado-hibrido-ssg-csr.md) | Aceptado |
 | 05 | [Gestionar el estado en Angular usando Signals para estado global y Query para estado de servidor](06-adr/05-gestion-estado-nativa-angular.md) | Aceptado |
 | 06 | [No implementar un Backend for Frontend (BFF)](06-adr/06-bff.md) | Aceptado |
