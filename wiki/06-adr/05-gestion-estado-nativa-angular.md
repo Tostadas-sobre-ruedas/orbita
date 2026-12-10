@@ -1,16 +1,14 @@
 ---
-title: >-
-  05. Gestionar el estado en Angular usando Signals para estado global y Query
-  para estado de servidor
+title: 05. Gestionar estado en Angular con Signals y Query
 description: ''
 published: true
-date: '2026-12-10T19:23:03.543Z'
+date: '2026-12-10T23:40:22.365Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-10T03:25:01.762Z'
 ---
 
-# 05. Gestionar el estado en Angular usando Signals para estado global y Query para estado de servidor
+# 05. Gestionar estado en Angular con Signals y Query
 
 Fecha: 2026-12-09 · Estado: Aceptado
 
@@ -47,4 +45,3 @@ Puntuación de **1 (malo)** a **5 (excelente)** según las necesidades de Órbit
 | **Separación clara de estado servidor vs. UI/sesión (25%)** | 5 | 4 | 2 |
 | **Ligereza de dependencias y simplicidad inicial (15%)** | 4 | 2 | 5 |
 | **Puntuación ponderada** | **4,85** | **3,10** | **2,75** |
-
