@@ -1,4 +1,16 @@
 ---
+title: '04 C3: Componentes AI Service'
+description: ''
+published: true
+date: '2026-12-10T23:26:02.806Z'
+tags: []
+editor: markdown
+dateCreated: '2026-12-10T21:32:30.151Z'
+---
+
+# 04 C3: Componentes AI Service
+
+---
 title: 04. c3: Componentes AI Service
 description: ''
 published: true
