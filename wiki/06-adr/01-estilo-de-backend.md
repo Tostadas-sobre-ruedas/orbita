@@ -110,3 +110,8 @@ Puntuación de **1 (malo)** a **5 (excelente)** según las prioridades actuales 
 | **Velocidad de entrega en tiempo acotado (20%)** | 5 | 5 | 2 |
 | **Escalabilidad independiente por módulo (10%)** | 1 | 2 | 5 |
 | **Puntuación ponderada** | **3,85** | **4,45** | **2,75** |
+<<<<<<< HEAD
+=======
+
+
+>>>>>>> 32c2b11 (docs:06-adr/01-estilo-backend decision matrix added)
