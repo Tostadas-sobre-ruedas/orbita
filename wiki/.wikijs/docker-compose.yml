@@ -2,9 +2,21 @@
 name: orbita-wiki
 
 services:
+  # Comprueba que WIKI_BRANCH existe en el monorepo antes de levantar nada; si no, el compose se detiene.
+  verificar-rama:
+    image: ghcr.io/requarks/wiki:3.9.0
+    entrypoint: ["sh", "/configuracion/verificar-rama.sh"]
+    environment:
+      WIKI_BRANCH: ${WIKI_BRANCH:-main}
+    volumes:
+      - ../..:/repos/orbita:ro
+      - ./configuracion:/configuracion:ro
+
   wiki:
     image: ghcr.io/requarks/wiki:3.9.0
     depends_on:
+      verificar-rama:
+        condition: service_completed_successfully
       db:
         condition: service_healthy
     # DB_PASS y la cuenta de administración (ADMIN_EMAIL, ADMIN_PASS) vienen de .env.public.
@@ -24,6 +36,9 @@ services:
 
   db:
     image: postgres:18.6
+    depends_on:
+      verificar-rama:
+        condition: service_completed_successfully
     # Configuración fija de Wiki.js: configuracion/aplicar.sh la aplica en cada arranque (ver LEEME.md).
     init: true
     entrypoint: ["/configuracion/arrancar.sh"]

@@ -58,14 +58,14 @@ perl -MHTTP::Tiny -e '
     headers => { "content-type" => "application/json" },
     content => "{\"strategyId\":" . cadena($ENV{WIKI_AUTH}) . ",\"username\":" . cadena($ENV{ADMIN_EMAIL})
       . ",\"password\":" . cadena($ENV{ADMIN_PASS}) . "}" });
-  die "no se pudo iniciar sesión: $r->{status} $r->{content}\n" unless $r->{success};
+  sub mensaje { my ($m) = $_[0] =~ /"message":"((?:[^"\\]|\\.)*)"/; $m // $_[0] }
+  die "ERROR: no se pudo iniciar sesión: " . mensaje($r->{content}) . "\n" unless $r->{success};
   my $c = $r->{headers}{"set-cookie"};
   my $cookies = join "; ", map { (split /;/)[0] } (ref $c ? @$c : ($c // ()));
   for my $accion ("sync", "importAll") {
     $r = $http->request("POST", "$api/storage/targets/$ENV{WIKI_TARGET}/actions/$accion",
       { headers => { cookie => $cookies } });
-    die "$accion falló: $r->{status} $r->{content}\n" unless $r->{success};
-    my ($m) = $r->{content} =~ /"message":"((?:[^"\\]|\\.)*)"/;
-    print "configuracion-wikijs: $accion: $m\n";
+    die "ERROR: $accion: " . mensaje($r->{content}) . "\n" unless $r->{success};
+    print "$accion: " . mensaje($r->{content}) . "\n";
   }
-' || log "ERROR: no se pudieron traer las páginas de la rama $rama; hazlo desde Administration → Storage → Git (Force Sync e Import Everything)"
+' 2>&1 | sed 's/^/configuracion-wikijs: /'  # el error, si lo hay, con su causa
