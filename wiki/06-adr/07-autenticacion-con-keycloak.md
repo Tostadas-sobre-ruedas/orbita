@@ -1,16 +1,16 @@
 ---
-title: >-
-  07. Delegar la autenticación y gestión de identidades a Keycloak mediante
-  OAuth2 / OIDC
+title: '07. Autenticación: Keycloak'
 description: ''
 published: true
-date: '2026-12-10T19:25:59.111Z'
+date: '2026-12-10T23:42:44.838Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-10T04:12:00.000Z'
 ---
 
-# 07. Delegar la autenticación y gestión de identidades a Keycloak mediante OAuth2 / OIDC
+# 07. Autenticación: Keycloak
+
+## 07. Gestionar identidades con Keycloak y OAuth2/OIDC
 
 Fecha: 2026-12-10 · Estado: Aceptado
 
@@ -48,4 +48,3 @@ Puntuación de **1 (malo)** a **5 (excelente)** según las necesidades de Órbit
 | **Menor carga de desarrollo de flujos críticos y flexibilidad (25%)** | 4 | 2 | 3 |
 | **Simplicidad operativa y ausencia de componente extra (20%)** | 3 | 4 | 4 |
 | **Puntuación ponderada** | **4,35** | **3,15** | **3,25** |
-
