@@ -1,7 +1,7 @@
-# 01. Gestionar el estado en Angular usando Signals para estado global y Query para estado de servidor
+# 02. Gestionar el estado en Angular usando Signals para estado global y Query para estado de servidor
 ---
 title: >-
-  01: Gestionar el estado en Angular usando Signals para estado global y
+  02: Gestionar el estado en Angular usando Signals para estado global y
   Query para estado de servidor
 description: ''
 published: true

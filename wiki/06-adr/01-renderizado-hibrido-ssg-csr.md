@@ -1,4 +1,4 @@
-# ADR-0004: Combinar SSG para la landing pública con CSR para login y vistas privadas en Angular
+# 01. Combinar SSG para la landing pública con CSR para login y vistas privadas en Angular
 
 Fecha: 2026-12-09 · Estado: Aceptado
 
