@@ -17,7 +17,7 @@ Todo lo de este grupo lo dibuja la propia wiki: se ve igual con o sin internet y
 Párrafo con *negrita*, _cursiva_, [.line-through]#tachado#, [.underline]#subrayado#, #resaltado#, H~2~O (subíndice), x^2^ (superíndice) y `código en línea`. +
 Este renglón empieza tras un salto de línea forzado con `+`.
 
-Enlaces: un link:/05-demos-de-wikijs/01-pagina-markdown[enlace a la página Markdown] y una dirección escrita tal cual, https://example.com, que se convierte sola en enlace.
+Enlaces: un link:/wiki/05-demos-de-wikijs/01-pagina-markdown[enlace a la página Markdown] y una dirección escrita tal cual, https://example.com, que se convierte sola en enlace.
 
 Nota al pie: una frase con nota al pie.footnote:[El texto de la nota al pie.]
 
@@ -218,11 +218,11 @@ Rúbrica: Sí
 [source,yaml]
 ----
 - title: Página Markdown
-  url: /05-demos-de-wikijs/01-pagina-markdown
+  url: /wiki/05-demos-de-wikijs/01-pagina-markdown
   description: La misma muestra, escrita en Markdown.
   color: blue
 - title: Recursos multimedia
-  url: /05-demos-de-wikijs/07-recursos-multimedia
+  url: /wiki/05-demos-de-wikijs/07-recursos-multimedia
   description: Imágenes y archivos subidos a la wiki.
   color: amber
 ----
@@ -230,13 +230,13 @@ Rúbrica: Sí
 
 *Lista automática de las páginas de una carpeta:*
 
-[block-index, path="05-demos-de-wikijs", columns="2"]
+[block-index, path="wiki/05-demos-de-wikijs", columns="2"]
 ====
 ====
 
 *Otra página insertada dentro de esta:*
 
-[block-include, path="05-demos-de-wikijs/02-pagina-visual", showTitle="true"]
+[block-include, path="wiki/05-demos-de-wikijs/02-pagina-visual", showTitle="true"]
 ====
 ====
 
@@ -255,7 +255,7 @@ Rúbrica: Sí
 ====
 ====
 
-[block-qr-code, value="http://localhost:3200/05-demos-de-wikijs/03-pagina-asciidoc", caption="Lleva a esta página"]
+[block-qr-code, value="http://localhost:3200/wiki/05-demos-de-wikijs/03-pagina-asciidoc", caption="Lleva a esta página"]
 ====
 ====
 
@@ -263,21 +263,21 @@ Rúbrica: Sí
 
 Imagen:
 
-image::/05-demos-de-wikijs/ejemplo-imagen.svg[Imagen de ejemplo]
+image::/wiki/05-demos-de-wikijs/ejemplo-imagen.svg[Imagen de ejemplo]
 
 Galería (cada imagen se abre en grande al hacer clic):
 
 [block-gallery]
 ====
-/05-demos-de-wikijs/ejemplo-imagen.svg
-/05-demos-de-wikijs/ejemplo-imagen-2.svg
+/_files/wiki/05-demos-de-wikijs/ejemplo-imagen.svg
+/_files/wiki/05-demos-de-wikijs/ejemplo-imagen-2.svg
 ====
 
-Archivo para descargar: link:/05-demos-de-wikijs/ejemplo-adjunto.csv[Descargar el CSV de ejemplo]
+Archivo para descargar: link:/wiki/05-demos-de-wikijs/ejemplo-adjunto.csv[Descargar el CSV de ejemplo]
 
 Visor de PDF:
 
-[block-pdf, src="/_files/05-demos-de-wikijs/ejemplo-documento.pdf", height="500"]
+[block-pdf, src="/_files/wiki/05-demos-de-wikijs/ejemplo-documento.pdf", height="500"]
 ====
 ====
 
@@ -285,7 +285,7 @@ NOTE: También existe un reproductor de video (bloque `media-player`), que solo 
 
 Grabación de una terminal:
 
-[block-asciinema, src="/_files/05-demos-de-wikijs/ejemplo-terminal.cast"]
+[block-asciinema, src="/_files/wiki/05-demos-de-wikijs/ejemplo-terminal.cast"]
 ====
 ====
 

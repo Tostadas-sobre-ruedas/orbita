@@ -13,7 +13,7 @@ Todo lo de este grupo lo dibuja la propia wiki: se ve igual con o sin internet y
 Párrafo con **negrita**, *cursiva*, ~~tachado~~, _subrayado_, ==resaltado==, H~2~O (subíndice), x^2^ (superíndice) y `código en línea`.
 Este renglón empieza tras un salto de línea simple, que se respeta sin dejar una línea en blanco.
 
-Enlaces: un [enlace a la portada de las demos](../05-demos-de-wikijs.md), un enlace por nombre de página como [[05-demos-de-wikijs/03-pagina-asciidoc|la página AsciiDoc]], y una dirección escrita tal cual, https://example.com, que se convierte sola en enlace.
+Enlaces: un [enlace a la portada de las demos](../05-demos-de-wikijs.md), un enlace por nombre de página como [[wiki/05-demos-de-wikijs/03-pagina-asciidoc|la página AsciiDoc]], y una dirección escrita tal cual, https://example.com, que se convierte sola en enlace.
 
 Emoji con su nombre: :smile: :rocket: :white_check_mark:
 
@@ -169,11 +169,11 @@ Rúbrica: Sí
 ::block-links-grid
 ```yaml
 - title: Página AsciiDoc
-  url: /05-demos-de-wikijs/03-pagina-asciidoc
+  url: /wiki/05-demos-de-wikijs/03-pagina-asciidoc
   description: La misma muestra, escrita en AsciiDoc.
   color: blue
 - title: Recursos multimedia
-  url: /05-demos-de-wikijs/07-recursos-multimedia
+  url: /wiki/05-demos-de-wikijs/07-recursos-multimedia
   description: Imágenes y archivos subidos a la wiki.
   color: amber
 ```
@@ -181,12 +181,12 @@ Rúbrica: Sí
 
 **Lista automática de las páginas de una carpeta:**
 
-::block-index{path="05-demos-de-wikijs" columns="2"}
+::block-index{path="wiki/05-demos-de-wikijs" columns="2"}
 ::
 
 **Otra página insertada dentro de esta:**
 
-::block-include{path="05-demos-de-wikijs/02-pagina-visual" showTitle="true"}
+::block-include{path="wiki/05-demos-de-wikijs/02-pagina-visual" showTitle="true"}
 ::
 
 ## Dentro de una línea de texto
@@ -203,7 +203,7 @@ Rúbrica: Sí
 ::block-countdown{date="2027-03-01T00:00:00Z" label="Inicio del próximo ciclo"}
 ::
 
-::block-qr-code{value="http://localhost:3200/05-demos-de-wikijs/01-pagina-markdown" caption="Lleva a esta página"}
+::block-qr-code{value="http://localhost:3200/wiki/05-demos-de-wikijs/01-pagina-markdown" caption="Lleva a esta página"}
 ::
 
 ## Archivos guardados en la wiki
@@ -215,15 +215,15 @@ Imagen:
 Galería (cada imagen se abre en grande al hacer clic):
 
 ::block-gallery
-/05-demos-de-wikijs/ejemplo-imagen.svg
-/05-demos-de-wikijs/ejemplo-imagen-2.svg
+/_files/wiki/05-demos-de-wikijs/ejemplo-imagen.svg
+/_files/wiki/05-demos-de-wikijs/ejemplo-imagen-2.svg
 ::
 
 Archivo para descargar: [Descargar el CSV de ejemplo](ejemplo-adjunto.csv)
 
 Visor de PDF:
 
-::block-pdf{src="/_files/05-demos-de-wikijs/ejemplo-documento.pdf" height="500"}
+::block-pdf{src="/_files/wiki/05-demos-de-wikijs/ejemplo-documento.pdf" height="500"}
 ::
 
 > [!NOTE]
@@ -231,7 +231,7 @@ Visor de PDF:
 
 Grabación de una terminal:
 
-::block-asciinema{src="/_files/05-demos-de-wikijs/ejemplo-terminal.cast"}
+::block-asciinema{src="/_files/wiki/05-demos-de-wikijs/ejemplo-terminal.cast"}
 ::
 
 # Con conexión a internet
