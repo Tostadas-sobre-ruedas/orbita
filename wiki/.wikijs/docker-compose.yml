@@ -33,6 +33,8 @@ services:
     environment:
       POSTGRES_DB: wiki
       POSTGRES_USER: wikijs
+      # Rama del monorepo de la que Wiki.js lee y en la que escribe: WIKI_BRANCH=<rama> docker compose up -d.
+      WIKI_BRANCH: ${WIKI_BRANCH:-main}
     restart: unless-stopped
     volumes:
       - wikijs_db:/var/lib/postgresql

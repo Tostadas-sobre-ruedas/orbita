@@ -8,7 +8,7 @@ SET "isEnabled" = true,
       'basicUsername', '',
       'basicPassword', '',
       'repoUrl', '/repos/orbita',        -- Repository URI
-      'branch', 'main',                  -- Branch
+      'branch', :'rama',                 -- Branch: WIKI_BRANCH del compose (main por defecto)
       'syncMode', 'sync',                -- Sync Direction: Sync (lee y escribe)
       'defaultName', 'Wiki.js Órbita',   -- Autor de los commits sin usuario
       'defaultEmail', 'wiki@orbita.local'
