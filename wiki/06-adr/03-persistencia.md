@@ -2,7 +2,7 @@
 title: '03. Persistencia: PostgreSQL'
 description: ''
 published: true
-date: '2026-12-10T23:46:31.544Z'
+date: '2026-12-10T23:49:05.785Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-10T12:00:00.000Z'
@@ -10,7 +10,7 @@ dateCreated: '2026-12-10T12:00:00.000Z'
 
 # 03. Persistencia: PostgreSQL
 
-## Persistir los datos en PostgreSQL
+## 03. Persistir los datos en PostgreSQL
 Fecha: 2026-12-10 · Estado: Aceptado
 
 ## Contexto
