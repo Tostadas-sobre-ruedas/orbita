@@ -1,4 +1,4 @@
-# 06-ADR
+# 06. ADRs
 
 Un **ADR** (*Architecture Decision Record*, o Registro de Decisión de Arquitectura) es un documento breve que registra una decisión técnica o de diseño relevante tomada durante el desarrollo de un proyecto, junto con el contexto y las razones que la motivaron.
 
