@@ -1,15 +1,16 @@
 ---
-title: 06. No implementar un Backend for Frontend (BFF)
+title: 06. No Backend for Frontend (BFF)
 description: ''
 published: true
-date: '2026-12-10T19:24:12.804Z'
+date: '2026-12-10T23:49:41.398Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-09T23:15:00.000Z'
 ---
 
-# 06. No implementar un Backend for Frontend (BFF)
+# 06. No Backend for Frontend (BFF)
 
+## 06. No implementar un Backend for Frontend (BFF)
 Fecha: 2026-12-09 · Estado: Aceptado
 
 ## Contexto
@@ -67,4 +68,3 @@ Puntuación de **1 (malo)** a **5 (excelente)** según las necesidades de Órbit
 | **Adaptación y consolidación de datos por rol (20%)** | 2 | 4 | 5 |
 | **Eficiencia de solicitudes desde el frontend (15%)** | 3 | 4 | 4 |
 | **Puntuación ponderada** | **4,30** | **3,35** | **2,35** |
-
