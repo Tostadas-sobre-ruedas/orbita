@@ -4,7 +4,7 @@ title: >-
   para estado de servidor
 description: ''
 published: true
-date: '2026-12-10T07:30:00.000Z'
+date: '2026-12-10T19:23:03.543Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-10T03:25:01.762Z'
@@ -35,3 +35,16 @@ Usaremos **Angular Signals** para el estado global y de UI en el cliente, y **Qu
 
 ## Cuando revisar esta decision
 → Revisar esta decisión si la app móvil necesita modo offline complejo con sincronización local avanzada que supere el manejo estándar de caché de consultas.
+
+## Matriz de decisión
+
+Puntuación de **1 (malo)** a **5 (excelente)** según las necesidades de Órbita (separación clara entre estado de servidor y estado global/UI, bajo código repetitivo para un equipo de 4 personas y sincronización tras mutaciones):
+
+| Criterio (peso) | Angular Signals + Query | NgRx Store completo | Solo HttpClient y observables/variables manuales |
+| :--- | :---: | :---: | :---: |
+| **Bajo código repetitivo y productividad del equipo (30%)** | 5 | 2 | 3 |
+| **Gestión de caché, sincronización y estados de carga/error (30%)** | 5 | 4 | 2 |
+| **Separación clara de estado servidor vs. UI/sesión (25%)** | 5 | 4 | 2 |
+| **Ligereza de dependencias y simplicidad inicial (15%)** | 4 | 2 | 5 |
+| **Puntuación ponderada** | **4,85** | **3,10** | **2,75** |
+
