@@ -4,7 +4,7 @@ title: >-
   administrados
 description: ''
 published: true
-date: '2026-12-10T07:30:00.000Z'
+date: '2026-12-10T19:27:17.402Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-10T04:20:00.000Z'
@@ -36,3 +36,16 @@ Desventajas:
 
 ## Cuando revisar esta decision
 → Revisar esta decisión si el sistema crece a decenas de microservicios independientes que justifiquen la orquestación avanzada de Amazon EKS, o si la organización define una estrategia multi-cloud o on-premise.
+
+## Matriz de decisión
+
+Puntuación de **1 (malo)** a **5 (excelente)** según las necesidades de Órbita (picos de tráfico previsibles, aislamiento de red para datos sensibles, costos controlados en un equipo pequeño, múltiples servicios/contenedores y soporte para extensiones de PostgreSQL como `pgvector`):
+
+| Criterio (peso) | AWS (S3 + CloudFront, ECS/EC2 + ALB, RDS) | PaaS simplificados (Render, Railway o Heroku) | Clúster Kubernetes autogestionado (EKS / K8s) |
+| :--- | :---: | :---: | :---: |
+| **Aislamiento de red, seguridad y soporte multi-servicio/`pgvector` (30%)** | 5 | 2 | 4 |
+| **Simplicidad operativa y adecuación a un equipo pequeño (30%)** | 4 | 4 | 1 |
+| **Escalabilidad ante picos de tráfico previsibles (20%)** | 5 | 3 | 5 |
+| **Control de costos en el alcance actual (20%)** | 4 | 3 | 2 |
+| **Puntuación ponderada** | **4,50** | **3,00** | **2,90** |
+
