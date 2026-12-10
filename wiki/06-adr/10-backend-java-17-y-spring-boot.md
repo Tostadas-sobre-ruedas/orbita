@@ -2,7 +2,7 @@
 title: 10. Backend Java 17 y Spring Boot
 description: ''
 published: true
-date: '2026-12-10T19:03:15.623Z'
+date: '2026-12-10T19:44:29.536Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-10T19:03:15.623Z'
@@ -33,3 +33,15 @@ Desventajas:
 
 ## Cuando revisar esta decision
 → Si una actualización formal del documento de requisitos cambia el stack tecnológico permitido o si surgen restricciones operativas o de rendimiento que el documento de requisitos habilite revisar.
+
+## Matriz de decisión
+
+Puntuación de **1 (malo)** a **5 (excelente)** según las necesidades de Órbita (alineación con el documento de requisitos, soporte para monolito modular con API REST, seguridad JWT, persistencia relacional/outbox e integración con servicios/IA, y consistencia del equipo):
+
+| Criterio (peso) | Java 17 y Spring Boot | Otras pilas tecnológicas evaluadas |
+| :--- | :---: | :---: |
+| **Alineación con el documento de requisitos y alcance (40%)** | 5 | 2 |
+| **Soporte para API REST, seguridad JWT, persistencia/outbox e IA (30%)** | 5 | 4 |
+| **Consistencia estructural, estandarización y criterios del equipo (30%)** | 5 | 3 |
+| **Puntuación ponderada** | **5,00** | **2,90** |
+
