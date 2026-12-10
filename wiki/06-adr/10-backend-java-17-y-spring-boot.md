@@ -2,7 +2,7 @@
 title: 10. Backend Java 17 y Spring Boot
 description: ''
 published: true
-date: '2026-12-10T23:32:00.991Z'
+date: '2026-12-10T23:50:47.090Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-10T19:03:15.623Z'
@@ -10,6 +10,7 @@ dateCreated: '2026-12-10T19:03:15.623Z'
 
 # 10. Backend Java 17 y Spring Boot
 
+## 10. Adoptar Java 17 y Spring Boot como base del backend monolito modular
 Fecha: 2026-12-10   ·   Estado: Aceptado
 
 ## Contexto
