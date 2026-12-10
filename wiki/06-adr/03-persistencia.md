@@ -1,14 +1,14 @@
 ---
-title: 03. Persistir los datos en PostgreSQL
+title: 03. Persistencia de datos en PostgreSQL
 description: ''
 published: true
-date: '2026-12-10T19:18:24.224Z'
+date: '2026-12-10T23:38:30.066Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-10T12:00:00.000Z'
 ---
 
-# 03. Persistir los datos en PostgreSQL
+# 03. Persistencia de datos en PostgreSQL
 
 Fecha: 2026-12-10 · Estado: Aceptado
 
@@ -50,4 +50,3 @@ Puntuación de **1 (malo)** a **5 (excelente)** según las necesidades del domin
 | **Tipos de datos, restricciones y extensiones (20%)** | 5 | 3 | 3 |
 | **Costo operativo y paridad entre entornos (20%)** | 5 | 5 | 3 |
 | **Puntuación ponderada** | **5,00** | **4,00** | **2,40** |
-
