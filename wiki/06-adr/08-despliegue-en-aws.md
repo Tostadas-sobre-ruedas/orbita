@@ -1,4 +1,16 @@
-# 06. Desplegar Órbita en AWS utilizando contenedores gestionados y servicios administrados
+---
+title: >-
+  08. Desplegar Órbita en AWS utilizando contenedores gestionados y servicios
+  administrados
+description: ''
+published: true
+date: '2026-12-10T07:30:00.000Z'
+tags: []
+editor: markdown
+dateCreated: '2026-12-10T04:20:00.000Z'
+---
+
+# 08. Desplegar Órbita en AWS utilizando contenedores gestionados y servicios administrados
 
 Fecha: 2026-12-10 · Estado: Aceptado
 

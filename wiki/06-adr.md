@@ -2,7 +2,7 @@
 title: 06. ADRs
 description: ''
 published: true
-date: '2026-12-10T04:31:23.454Z'
+date: '2026-12-10T07:30:00.000Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-10T03:07:01.927Z'
@@ -21,7 +21,7 @@ Un **ADR** (*Architecture Decision Record*, o Registro de Decisión de Arquitect
 
 ## Estructura habitual de un ADR
 
-- **Título e identificador:** Nombre claro y corto de la decisión en minúsculas, sin tildes ni espacios (por ejemplo, `01-renderizado-hibrido-ssg-csr.md`).
+- **Título e identificador:** Nombre claro y corto de la decisión en minúsculas, sin tildes ni espacios (por ejemplo, `04-renderizado-hibrido-ssg-csr.md`).
 - **Estado:** Indica si la decisión está *Propuesta*, *Aceptada*, *Reemplazada* o *Obsoleta*.
 - **Contexto:** Explica el problema, necesidad o restricción técnica que motivó la decisión.
 - **Decisión:** Describe de forma concreta qué se decidió hacer.
@@ -37,7 +37,11 @@ Un **ADR** (*Architecture Decision Record*, o Registro de Decisión de Arquitect
 
 | # | Decisión | Estado |
 |---|----------|--------|
-| 01 | [Combinar SSG para la landing pública con CSR para login y vistas privadas en Angular](06-adr/01-renderizado-hibrido-ssg-csr.md) | Aceptado |
-| 02 | [Gestionar el estado en Angular usando Signals para estado global y Query para estado de servidor](06-adr/02-gestion-estado-nativa-angular.md) | Aceptado |
-| 05 | [Delegar la autenticación y gestión de identidades a Keycloak mediante OAuth2 / OIDC](06-adr/05-autenticacion-con-keycloak.md) | Aceptado |
-| 06 | [Desplegar Órbita en AWS utilizando contenedores gestionados y servicios administrados](06-adr/06-despliegue-en-aws.md) | Aceptado |
+| 01 | Estilo de backend *(pendiente)* | — |
+| 02 | [Definir REST como mecanismo de comunicación y establecer el procesamiento síncrono y asíncrono](06-adr/02-comunicacion.md) | Aceptado |
+| 03 | Persistencia *(pendiente)* | — |
+| 04 | [Combinar SSG para la landing pública con CSR para login y vistas privadas en Angular](06-adr/04-renderizado-hibrido-ssg-csr.md) | Aceptado |
+| 05 | [Gestionar el estado en Angular usando Signals para estado global y Query para estado de servidor](06-adr/05-gestion-estado-nativa-angular.md) | Aceptado |
+| 06 | [No implementar un Backend for Frontend (BFF)](06-adr/06-bff.md) | Aceptado |
+| 07 | [Delegar la autenticación y gestión de identidades a Keycloak mediante OAuth2 / OIDC](06-adr/07-autenticacion-con-keycloak.md) | Aceptado |
+| 08 | [Desplegar Órbita en AWS utilizando contenedores gestionados y servicios administrados](06-adr/08-despliegue-en-aws.md) | Aceptado |
