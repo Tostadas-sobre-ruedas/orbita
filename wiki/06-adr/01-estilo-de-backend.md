@@ -14,9 +14,9 @@ Fecha: 2026-12-10 · Estado: Aceptado
 
 ## Contexto
 
-Órbita reúne varias áreas de negocio con reglas propias: usuarios y roles, programas y cursos, sesiones y asistencia, tareas y entregas, calificaciones y notificaciones. Muchas operaciones cruzan esas áreas; por ejemplo, publicar una nota toca la entrega, el libro de notas y los avisos al estudiante.
+Órbita reúne varias áreas de negocio con reglas propias (cursos, entregas, calificaciones, notificaciones, etc.), y muchas operaciones cruzan esas áreas; por ejemplo, publicar una nota toca la entrega y los avisos al estudiante.
 
-El equipo es de 4-5 personas, con un tiempo de desarrollo acotado, y necesita una estructura que permita trabajar en paralelo por área sin pisarse y que sea sencilla de desplegar y depurar. El repositorio ya separa el backend en `apps/backend/modules/` y `apps/backend/shared/`.
+El equipo es de 4 personas, con un tiempo de desarrollo acotado, y necesita una estructura que permita trabajar en paralelo por área y que sea sencilla de desplegar.
 
 ## Decisión
 
@@ -80,25 +80,19 @@ sequenceDiagram
 
 1. **Microservicios** — Descartado porque exige despliegue, monitoreo y comunicación por red entre servicios y transacciones distribuidas, un costo operativo que el equipo no puede asumir en el MVP.
 2. **Monolito tradicional en capas globales** (un único paquete de controladores, servicios y repositorios) — Descartado porque mezcla las áreas de negocio, dificulta repartir el trabajo y tiende a generar dependencias cruzadas difíciles de deshacer.
-3. **Arquitectura hexagonal dentro de cada módulo** — Descartada por ahora porque añade puertos y adaptadores que no aportan un beneficio proporcional al tamaño actual del proyecto.
 
 ## Consecuencias
 
 **Ventajas:**
 + Un solo artefacto que compilar, probar y desplegar.
 + Las operaciones que cruzan módulos se resuelven con llamadas en memoria y en una misma transacción.
-+ Cada integrante puede trabajar en su módulo con límites claros.
-+ Los módulos bien delimitados facilitan extraer uno como servicio independiente si algún día hace falta.
 
 **Desventajas:**
-- Los límites entre módulos dependen de la disciplina del equipo; conviene verificarlos con pruebas de arquitectura (por ejemplo, Spring Modulith o ArchUnit).
+- Los límites entre módulos dependen de la disciplina del equipo.
 - Todo el backend escala en conjunto, aunque la carga se concentre en un solo módulo.
-- Un error grave en un módulo puede afectar a toda la aplicación.
 
 ## Cuando revisar esta decisión
 
 → Si un módulo necesita escalar o desplegarse con un ritmo muy distinto al resto.
 
-→ Si los límites entre módulos se rompen con frecuencia y las pruebas de arquitectura no alcanzan para contenerlo.
-
-→ Si la lógica de un módulo crece lo suficiente para justificar una arquitectura hexagonal en él.
+→ Si los límites entre módulos se rompen con frecuencia.
