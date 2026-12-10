@@ -2,7 +2,7 @@
 title: 09. Angular como Framework Frontend
 description: ''
 published: true
-date: '2026-12-10T18:59:04.506Z'
+date: '2026-12-10T19:43:43.020Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-10T18:59:04.506Z'
@@ -33,3 +33,16 @@ Desventajas:
 
 ## Cuando revisar esta decision
 → Si el equipo incorpora desarrolladores sin experiencia previa en Angular y los tiempos de entrega del frontend se ven afectados críticamente, o si se requiere compartir directamente componentes de interfaz con un ecosistema basado exclusivamente en React.
+
+## Matriz de decisión
+
+Puntuación de **1 (malo)** a **5 (excelente)** según las necesidades de Órbita (uniformidad arquitectónica, tipado estricto con TypeScript, mantenibilidad a largo plazo, convenciones claras para todo el equipo y menor curva/boilerplate inicial):
+
+| Criterio (peso) | Angular con TypeScript | React (con TypeScript) |
+| :--- | :---: | :---: |
+| **Uniformidad arquitectónica y convenciones del equipo (35%)** | 5 | 2 |
+| **Ecosistema integrado (routing, guards, interceptores, forms) (30%)** | 5 | 3 |
+| **Mantenibilidad a largo plazo y tipado estricto (20%)** | 5 | 4 |
+| **Curva de aprendizaje inicial y menor boilerplate (15%)** | 2 | 4 |
+| **Puntuación ponderada** | **4,55** | **3,00** |
+
