@@ -1,15 +1,16 @@
 ---
-title: 09. Angular como Framework Frontend
+title: '09. Frontend: Angular'
 description: ''
 published: true
-date: '2026-12-10T19:43:43.020Z'
+date: '2026-12-10T23:44:11.153Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-10T18:59:04.506Z'
 ---
 
-# 09. Angular como Framework Frontend
+# 09. Frontend: Angular
 
+## 09. Usar Angular como Framework del Frontend
 Fecha: 2026-12-10   ·   Estado: Aceptado
 
 ## Contexto
@@ -45,4 +46,3 @@ Puntuación de **1 (malo)** a **5 (excelente)** según las necesidades de Órbit
 | **Mantenibilidad a largo plazo y tipado estricto (20%)** | 5 | 4 |
 | **Curva de aprendizaje inicial y menor boilerplate (15%)** | 2 | 4 |
 | **Puntuación ponderada** | **4,55** | **3,00** |
-
