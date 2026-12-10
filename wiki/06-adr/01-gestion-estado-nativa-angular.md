@@ -1,6 +1,7 @@
+# 01. Gestionar el estado en Angular usando Signals para estado global y Query para estado de servidor
 ---
 title: >-
-  ADR-0005: Gestionar el estado en Angular usando Signals para estado global y
+  01: Gestionar el estado en Angular usando Signals para estado global y
   Query para estado de servidor
 description: ''
 published: true
@@ -10,9 +11,6 @@ editor: markdown
 dateCreated: '2026-12-10T03:25:01.762Z'
 ---
 
-# ADR-0005: Gestionar el estado en Angular usando Signals para estado global y Query para estado de servidor
-
-# ADR-0005: Gestionar el estado en Angular usando Signals para estado global y Query para estado de servidor
 
 Fecha: 2026-12-09 · Estado: Aceptado
 
