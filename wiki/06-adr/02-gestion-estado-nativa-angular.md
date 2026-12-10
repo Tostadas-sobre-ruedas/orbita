@@ -1,4 +1,3 @@
-
 ---
 title: >-
   02: Gestionar el estado en Angular usando Signals para estado global y
