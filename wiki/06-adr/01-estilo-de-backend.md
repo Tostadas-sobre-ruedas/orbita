@@ -2,7 +2,7 @@
 title: '01. Backend: Monolito Modular'
 description: ''
 published: true
-date: '2026-12-10T23:33:22.549Z'
+date: '2026-12-10T23:45:20.920Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-10T12:00:00.000Z'
@@ -10,6 +10,7 @@ dateCreated: '2026-12-10T12:00:00.000Z'
 
 # 01. Backend: Monolito Modular
 
+## 01. Construir el backend como un monolito modular organizado en capas por módulo
 Fecha: 2026-12-10 · Estado: Aceptado
 
 ## Contexto
