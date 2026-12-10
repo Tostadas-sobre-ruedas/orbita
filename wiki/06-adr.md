@@ -32,3 +32,12 @@ Un **ADR** (*Architecture Decision Record*, o Registro de Decisión de Arquitect
 
 - Los archivos `.md` de la carpeta `06-adr/` documentan decisiones técnicas y de arquitectura del proyecto.
 - Trabajar en una rama de desarrollo y sincronizar con Wiki.js permite revisar los cambios antes de integrarlos a `main`.
+
+## Índice de ADRs
+
+| # | Decisión | Estado |
+|---|----------|--------|
+| 01 | [Combinar SSG para la landing pública con CSR para login y vistas privadas en Angular](06-adr/01-renderizado-hibrido-ssg-csr.md) | Aceptado |
+| 02 | [Gestionar el estado en Angular usando Signals para estado global y Query para estado de servidor](06-adr/02-gestion-estado-nativa-angular.md) | Aceptado |
+| 05 | [Delegar la autenticación y gestión de identidades a Keycloak mediante OAuth2 / OIDC](06-adr/05-autenticacion-con-keycloak.md) | Aceptado |
+| 06 | [Desplegar Órbita en AWS utilizando contenedores gestionados y servicios administrados](06-adr/06-despliegue-en-aws.md) | Aceptado |

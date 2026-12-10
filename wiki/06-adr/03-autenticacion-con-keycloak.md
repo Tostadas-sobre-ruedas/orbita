@@ -3,7 +3,7 @@
 Fecha: 2026-12-10 · Estado: Aceptado
 
 ## Contexto
-Órbita es una plataforma educativa cerrada donde el acceso requiere autenticación previa y los permisos varían estrictamente según el rol del usuario (**Administrador**, **Profesor** o **Estudiante**).
+Órbita es una plataforma educativa cerrada donde el acceso requiere autenticación previa y los permisos varían estrictamente según el rol del usuario (**Admin**, **Profesor**, **Auxiliar** o **Estudiante**).
 El sistema contará con una aplicación web en Angular y una aplicación móvil híbrida/PWA, además de integrarse con servicios backend en Spring Boot y Python. Se necesita emitir tokens seguros (JWT), evitar el registro abierto al público general y contar con una solución portable tanto en entornos locales de desarrollo como en producción sin acoplarse a un único proveedor comercial.
 
 ## Decisión
@@ -15,7 +15,7 @@ Usaremos **Keycloak** como proveedor externo de identidad (IdP) mediante los est
 
 ## Consecuencias
 Ventajas:
-+ Centraliza la emisión de tokens JWT, sesiones y gestión de roles (*Admin*, *Profesor*, *Estudiante*) tanto para la web en Angular como para la app móvil.
++ Centraliza la emisión de tokens JWT, sesiones y gestión de roles (*Admin*, *Profesor*, *Auxiliar*, *Estudiante*) tanto para la web en Angular como para la app móvil.
 + Permite levantar exactamente el mismo servidor de identidad en desarrollo local (Docker) y en producción.
 + Deshabilita el auto-registro público de forma nativa, cumpliendo el requisito de plataforma cerrada.
 Desventajas:
