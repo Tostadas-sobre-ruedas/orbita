@@ -1,7 +1,18 @@
-# ADR-002: Definir REST como mecanismo de comunicación y establecer el procesamiento síncrono y asíncrono
+---
+title: >-
+  02. Definir REST como mecanismo de comunicación y establecer el
+  procesamiento síncrono y asíncrono
+description: ''
+published: true
+date: '2026-12-10T07:30:00.000Z'
+tags: []
+editor: markdown
+dateCreated: '2026-12-09T23:10:00.000Z'
+---
 
-**Fecha:** 2026-12-09  
-**Estado:** Aceptado
+# 02. Definir REST como mecanismo de comunicación y establecer el procesamiento síncrono y asíncrono
+
+Fecha: 2026-12-09 · Estado: Aceptado
 
 ## Contexto
 

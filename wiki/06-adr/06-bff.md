@@ -1,7 +1,16 @@
-# ADR-006: No implementar un Backend for Frontend (BFF)
+---
+title: 06. No implementar un Backend for Frontend (BFF)
+description: ''
+published: true
+date: '2026-12-10T07:30:00.000Z'
+tags: []
+editor: markdown
+dateCreated: '2026-12-09T23:15:00.000Z'
+---
 
-**Fecha:** 2026-12-09  
-**Estado:** Aceptado
+# 06. No implementar un Backend for Frontend (BFF)
+
+Fecha: 2026-12-09 · Estado: Aceptado
 
 ## Contexto
 

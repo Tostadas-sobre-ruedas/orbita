@@ -1,4 +1,16 @@
-# 01. Combinar SSG para la landing pública con CSR para login y vistas privadas en Angular
+---
+title: >-
+  04. Combinar SSG para la landing pública con CSR para login y vistas
+  privadas en Angular
+description: ''
+published: true
+date: '2026-12-10T07:30:00.000Z'
+tags: []
+editor: markdown
+dateCreated: '2026-12-09T23:05:00.000Z'
+---
+
+# 04. Combinar SSG para la landing pública con CSR para login y vistas privadas en Angular
 
 Fecha: 2026-12-09 · Estado: Aceptado
 

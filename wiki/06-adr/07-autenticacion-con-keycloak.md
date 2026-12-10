@@ -1,4 +1,16 @@
-# 05. Delegar la autenticación y gestión de identidades a Keycloak mediante OAuth2 / OIDC
+---
+title: >-
+  07. Delegar la autenticación y gestión de identidades a Keycloak mediante
+  OAuth2 / OIDC
+description: ''
+published: true
+date: '2026-12-10T07:30:00.000Z'
+tags: []
+editor: markdown
+dateCreated: '2026-12-10T04:12:00.000Z'
+---
+
+# 07. Delegar la autenticación y gestión de identidades a Keycloak mediante OAuth2 / OIDC
 
 Fecha: 2026-12-10 · Estado: Aceptado
 
