@@ -1,16 +1,14 @@
 ---
-title: >-
-  02. Definir REST como mecanismo de comunicación y establecer el procesamiento
-  síncrono y asíncrono
+title: '02. Comunicacion: REST'
 description: ''
 published: true
-date: '2026-12-10T19:16:41.865Z'
+date: '2026-12-10T23:37:41.147Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-09T23:10:00.000Z'
 ---
 
-# 02. Definir REST como mecanismo de comunicación y establecer el procesamiento síncrono y asíncrono
+# 02. Comunicacion: REST
 
 Fecha: 2026-12-09 · Estado: Aceptado
 
@@ -73,4 +71,3 @@ Puntuación de **1 (malo)** a **5 (excelente)** según las necesidades actuales 
 | **Eficiencia y respuesta sin bloquear al usuario (25%)** | 4 | 4 | 5 |
 | **Mantenibilidad y control de contratos/estado (20%)** | 4 | 3 | 3 |
 | **Puntuación ponderada** | **4,55** | **2,70** | **2,95** |
-
