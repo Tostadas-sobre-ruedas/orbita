@@ -2,7 +2,7 @@
 title: 03. Persistir los datos en PostgreSQL
 description: ''
 published: true
-date: '2026-12-10T12:00:00.000Z'
+date: '2026-12-10T19:18:24.224Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-10T12:00:00.000Z'
@@ -38,3 +38,16 @@ Usaremos **PostgreSQL** como base de datos relacional del backend.
 ## Cuando revisar esta decisión
 
 → Si aparecen datos que no encajan en el modelo relacional y su volumen justifique un almacenamiento especializado.
+
+## Matriz de decisión
+
+Puntuación de **1 (malo)** a **5 (excelente)** según las necesidades del dominio de Órbita (modelo fuertemente relacional, consistencia estricta, auditoría y paridad entre entornos local y producción):
+
+| Criterio (peso) | PostgreSQL | MySQL / MariaDB | Base de datos documental (NoSQL, ej. MongoDB) |
+| :--- | :---: | :---: | :---: |
+| **Consistencia estricta, ACID e integridad relacional (35%)** | 5 | 4 | 2 |
+| **Adecuación al dominio relacional y auditoría (25%)** | 5 | 4 | 2 |
+| **Tipos de datos, restricciones y extensiones (20%)** | 5 | 3 | 3 |
+| **Costo operativo y paridad entre entornos (20%)** | 5 | 5 | 3 |
+| **Puntuación ponderada** | **5,00** | **4,00** | **2,40** |
+
