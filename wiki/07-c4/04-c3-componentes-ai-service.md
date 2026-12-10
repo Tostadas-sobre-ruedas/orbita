@@ -1,5 +1,5 @@
 ---
-title: 04-c3-componentes-ai-service
+title: 04. c3: Componentes AI Service
 description: ''
 published: true
 date: '2026-12-10T21:32:30.151Z'
