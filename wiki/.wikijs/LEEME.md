@@ -14,7 +14,7 @@ docker compose up -d
 - **Usuario:** admin@orbita.local
 - **Contraseña:** admin1234
 
-El contenedor monta el monorepo (dos carpetas arriba de esta) en `/repos/orbita`, con escritura. Funciona igual en Linux, Windows y Mac, sin pasos previos: el compose marca el repositorio como seguro para Git (`safe.directory`), sea quien sea su dueño en cada computadora, y `.gitattributes` hace que todo archivo de texto se escriba con LF también en Windows, así que el Git del contenedor no ve cambios que no existen.
+El contenedor monta el monorepo (dos carpetas arriba de esta) en `/repos/orbita`, con escritura. Funciona igual en Linux, Windows y Mac, sin pasos previos: el compose monta `configuracion/gitconfig` como configuración de Git del contenedor, que marca el repositorio como seguro (`safe.directory`) sea quien sea su dueño en cada computadora, y `.gitattributes` hace que todo archivo de texto se escriba con LF también en Windows, así que el Git del contenedor no ve cambios que no existen.
 
 En una copia clonada antes de este `.gitattributes`, reescribe una vez los archivos con LF, desde la raíz del monorepo y con la copia limpia (`git status` sin cambios: el `reset --hard` descarta lo que no tenga commit):
 
@@ -42,6 +42,7 @@ Wiki.js guarda su configuración en su base de datos, no en el repositorio. La p
 
 - `01-sitio.sql`: título `Órbita`; *Storage → Configuration* sin *Add Locale Prefix*, con *Strip Leading H1 and Use as Page Title*, sin *Map README to Home* (si estuviera activo, la portada sería el `README.md` de la raíz del monorepo y Wiki.js ignoraría `home.json`), y *Sync Interval* `1m`; en *General → Features*, desactivados *Allow Comments*, *Allow Live Notes*, *Glossary* y *Link Glossary Terms*: la wiki solo guarda lo que vive como archivo en este repositorio, y los comentarios, las notas en vivo y el glosario de Wiki.js solo se guardan en su base de datos. (El glosario de Órbita es una página de la wiki.)
 - `02-almacenamiento-git.sql`: destino *Git* activo, *Authentication Type* `Basic` (sin usuario ni contraseña), *Repository URI* `/repos/orbita`, *Branch* `WIKI_BRANCH` (`main` por defecto; ver *Levantar*) y *Sync Direction* `Sync`.
+- `gitconfig`: no es de la base de datos; se monta en el contenedor de Wiki.js como su `/etc/gitconfig`. Marca el monorepo como seguro para Git. Tiene que ser un archivo: Wiki.js trabaja sobre su propia copia y usa el monorepo como remoto, y Git no pasa sus variables de entorno de configuración al proceso que lee y escribe ese remoto.
 
 El idioma es el inglés por defecto de Wiki.js. Estos ajustes son fijos: si se cambian desde *Administration*, vuelven a estos valores en el siguiente arranque de la base de datos. Para cambiarlos de verdad, edita el `.sql` y reinicia la base (`docker compose restart db`). Solo pisan las claves que nombran; lo demás de la configuración no se toca. Al cambiar *Map README to Home* en una instancia que ya existe, la portada queda mal: Wiki.js reemplaza el contenido de la `home` anterior pero no su tipo, y `/` muestra el JSON de `home.json` como texto. Levanta desde cero (`docker compose down -v` y `docker compose up -d`).
 
