@@ -1,5 +1,5 @@
 ---
-title: '04 C3: Componentes AI Service'
+title: '02. AI Service'
 description: ''
 published: true
 date: '2026-12-10T23:26:02.806Z'
@@ -7,9 +7,7 @@ tags: []
 editor: markdown
 dateCreated: '2026-12-10T21:32:30.151Z'
 ---
-# 04. C3: Componentes - AI Service
-
-# 04. C3: Componentes - AI Service
+# 02. AI Service
 
 Desglose interno del contenedor **AI Service (Microservicio en Python / FastAPI)**, mostrando sus endpoints HTTP (`/intent`, `/similar`, `/ask`), el consumidor asíncrono de eventos desde Kafka, el pipeline RAG con guardrails de anonimización, la generación de embeddings contra **pgvector** y la integración con el **LLM Externo**.
 

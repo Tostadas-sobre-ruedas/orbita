@@ -1,5 +1,5 @@
 ---
-title: '05. C3: Componentes - Frontend'
+title: '03. Frontend'
 description: ''
 published: true
 date: '2026-12-10T23:25:11.055Z'
@@ -8,9 +8,7 @@ editor: markdown
 dateCreated: '2026-12-10T23:25:11.055Z'
 ---
 
-# 05. C3: Componentes - Frontend
-
-# 05. C3: Componentes - Frontend Web SPA
+# 03. Frontend
 
 Desglose interno del contenedor **Cliente Web SPA (Angular + TypeScript)**, mostrando la separación entre la landing pública pre-renderizada (SSG) y las vistas privadas (CSR), los guards de rutas e interceptores de seguridad OIDC/JWT, los módulos funcionales por dominio, el manejo de estado reactivo y las integraciones con **Keycloak**, **Órbita Backend** (REST + STOMP WebSockets) y **DOT / Byte**.
 
