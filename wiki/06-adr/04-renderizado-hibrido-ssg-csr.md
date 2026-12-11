@@ -2,7 +2,7 @@
 title: 04. Renderizado SSG y CSR
 description: ''
 published: true
-date: '2026-12-10T23:48:29.847Z'
+date: '2026-12-11T00:19:24.703Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-09T23:05:00.000Z'
@@ -10,7 +10,7 @@ dateCreated: '2026-12-09T23:05:00.000Z'
 
 # 04. Renderizado SSG y CSR
 
-## 04. Combinar SSG para la landing pública con CSR para login y vistas privadas en Angular
+# 04. Combinar SSG para la landing pública con CSR para login y vistas privadas en Angular
 Fecha: 2026-12-09 · Estado: Aceptado
 
 ## Contexto
