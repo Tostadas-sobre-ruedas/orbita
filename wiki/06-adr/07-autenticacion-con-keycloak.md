@@ -2,7 +2,7 @@
 title: '07. Autenticación: Keycloak'
 description: ''
 published: true
-date: '2026-12-10T23:42:44.838Z'
+date: '2026-12-11T00:19:48.956Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-10T04:12:00.000Z'
@@ -10,7 +10,7 @@ dateCreated: '2026-12-10T04:12:00.000Z'
 
 # 07. Autenticación: Keycloak
 
-## 07. Gestionar identidades con Keycloak y OAuth2/OIDC
+# 07. Gestionar identidades con Keycloak y OAuth2/OIDC
 
 Fecha: 2026-12-10 · Estado: Aceptado
 
