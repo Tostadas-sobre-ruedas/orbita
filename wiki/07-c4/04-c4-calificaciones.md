@@ -2,7 +2,7 @@
 title: '04. C4: Calificaciones'
 description: ''
 published: true
-date: '2026-12-11T02:02:39.239Z'
+date: '2026-12-11T02:08:01.474Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-11T01:56:11.141Z'
@@ -15,5 +15,4 @@ dateCreated: '2026-12-11T01:56:11.141Z'
 ## Descripción
 Esta sección reúne los diagramas de código del módulo de: 
 
-- Calificaciones: configuración de ponderaciones y rúbricas,
- evaluación de entregas, cálculo, publicación y modificación de notas.
+- Calificaciones: configuración de ponderaciones y rúbricas, evaluación de entregas, cálculo, publicación y modificación de notas.
