@@ -1,15 +1,16 @@
 ---
-title: 06. No implementar un Backend for Frontend (BFF)
+title: 06. No Backend for Frontend (BFF)
 description: ''
 published: true
-date: '2026-12-10T07:30:00.000Z'
+date: '2026-12-11T00:19:41.001Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-09T23:15:00.000Z'
 ---
 
-# 06. No implementar un Backend for Frontend (BFF)
+# 06. No Backend for Frontend (BFF)
 
+# 06. No implementar un Backend for Frontend (BFF)
 Fecha: 2026-12-09 · Estado: Aceptado
 
 ## Contexto
@@ -55,3 +56,15 @@ La adaptación de la información y la organización de las solicitudes se resol
 → Si la cantidad de solicitudes desde el frontend afecta considerablemente el rendimiento de la aplicación.
 
 → Si la adaptación y consolidación de información desde el frontend genera una complejidad que justifique incorporar una capa BFF.
+
+## Matriz de decisión
+
+Puntuación de **1 (malo)** a **5 (excelente)** según las necesidades de Órbita (alcance actual, tiempo de desarrollo acotado, monolito modular y simplicidad de componentes frente a agregación de datos por rol):
+
+| Criterio (peso) | Consumo directo de APIs REST | BFF único para el frontend | BFF independiente por cada rol |
+| :--- | :---: | :---: | :---: |
+| **Menor esfuerzo, tiempo y complejidad de componentes (35%)** | 5 | 3 | 1 |
+| **Adecuación al alcance actual y monolito modular (30%)** | 5 | 3 | 2 |
+| **Adaptación y consolidación de datos por rol (20%)** | 2 | 4 | 5 |
+| **Eficiencia de solicitudes desde el frontend (15%)** | 3 | 4 | 4 |
+| **Puntuación ponderada** | **4,30** | **3,35** | **2,35** |

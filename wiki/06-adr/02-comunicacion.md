@@ -1,17 +1,16 @@
 ---
-title: >-
-  02. Definir REST como mecanismo de comunicación y establecer el
-  procesamiento síncrono y asíncrono
+title: '02. Comunicacion: REST'
 description: ''
 published: true
-date: '2026-12-10T07:30:00.000Z'
+date: '2026-12-11T00:19:07.488Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-09T23:10:00.000Z'
 ---
 
-# 02. Definir REST como mecanismo de comunicación y establecer el procesamiento síncrono y asíncrono
+# 02. Comunicacion: REST
 
+# 02. Definir REST como mecanismo de comunicación y establecer el procesamiento síncrono y asíncrono
 Fecha: 2026-12-09 · Estado: Aceptado
 
 ## Contexto
@@ -61,3 +60,15 @@ Algunos ejemplos:
 → Si el volumen de operaciones asíncronas aumenta y se necesita implementar un mecanismo especializado de mensajería o procesamiento de eventos.
 
 → Si REST deja de cubrir adecuadamente las necesidades de comunicación del sistema.
+
+## Matriz de decisión
+
+Puntuación de **1 (malo)** a **5 (excelente)** según las necesidades actuales de Órbita (monolito modular, simplicidad de integración, tiempos de respuesta sin bloqueo por servicios externos y alcance actual):
+
+| Criterio (peso) | REST + criterio síncrono/asíncrono | GraphQL | Eventos como mecanismo principal |
+| :--- | :---: | :---: | :---: |
+| **Simplicidad y facilidad de integración (30%)** | 5 | 2 | 2 |
+| **Adecuación al alcance actual del proyecto (25%)** | 5 | 2 | 2 |
+| **Eficiencia y respuesta sin bloquear al usuario (25%)** | 4 | 4 | 5 |
+| **Mantenibilidad y control de contratos/estado (20%)** | 4 | 3 | 3 |
+| **Puntuación ponderada** | **4,55** | **2,70** | **2,95** |
