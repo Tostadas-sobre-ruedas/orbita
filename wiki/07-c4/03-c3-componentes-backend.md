@@ -197,7 +197,7 @@ Desglose interno del contenedor **Órbita Backend (Monolito Modular en Spring Bo
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="e-acad-outbox" edge="1" parent="1" source="c3-acad-svc" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#744210;strokeWidth=1.6;endArrow=block;endFill=1;dashed=1;fontSize=10;fontColor=#744210;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0.15;entryY=0;entryDx=0;entryDy=0;" target="c3-outbox" value="Evento dominio">
+        <mxCell id="e-acad-outbox" edge="1" parent="1" source="c3-acad-svc" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#744210;strokeWidth=1.6;endArrow=block;endFill=1;dashed=1;fontSize=10;fontColor=#744210;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0.15;entryY=0;entryDx=0;entryDy=0;" target="c3-outbox" value="Emite EnrollmentCreated">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="625" y="574" />
@@ -206,7 +206,7 @@ Desglose interno del contenedor **Órbita Backend (Monolito Modular en Spring Bo
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="e-sub-outbox" edge="1" parent="1" source="c3-sub-svc" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#744210;strokeWidth=1.6;endArrow=block;endFill=1;dashed=1;fontSize=10;fontColor=#744210;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="c3-outbox" value="Evento dominio">
+        <mxCell id="e-sub-outbox" edge="1" parent="1" source="c3-sub-svc" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#744210;strokeWidth=1.6;endArrow=block;endFill=1;dashed=1;fontSize=10;fontColor=#744210;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="c3-outbox" value="Emite SubmissionCreated">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="955" y="574" />
@@ -215,7 +215,7 @@ Desglose interno del contenedor **Órbita Backend (Monolito Modular en Spring Bo
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="e-grad-outbox" edge="1" parent="1" source="c3-grad-svc" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#744210;strokeWidth=1.6;endArrow=block;endFill=1;dashed=1;fontSize=10;fontColor=#744210;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0.85;entryY=0;entryDx=0;entryDy=0;" target="c3-outbox" value="Evento dominio">
+        <mxCell id="e-grad-outbox" edge="1" parent="1" source="c3-grad-svc" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#744210;strokeWidth=1.6;endArrow=block;endFill=1;dashed=1;fontSize=10;fontColor=#744210;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0.85;entryY=0;entryDx=0;entryDy=0;" target="c3-outbox" value="Emite GradesPublished">
           <mxGeometry relative="1" x="0.0255" as="geometry">
             <mxPoint x="1" as="offset" />
             <Array as="points">
