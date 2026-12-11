@@ -2,7 +2,7 @@
 title: '02. Comunicacion: REST'
 description: ''
 published: true
-date: '2026-12-10T23:48:52.601Z'
+date: '2026-12-11T00:19:07.488Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-09T23:10:00.000Z'
@@ -10,7 +10,7 @@ dateCreated: '2026-12-09T23:10:00.000Z'
 
 # 02. Comunicacion: REST
 
-## 02. Definir REST como mecanismo de comunicación y establecer el procesamiento síncrono y asíncrono
+# 02. Definir REST como mecanismo de comunicación y establecer el procesamiento síncrono y asíncrono
 Fecha: 2026-12-09 · Estado: Aceptado
 
 ## Contexto
