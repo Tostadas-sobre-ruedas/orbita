@@ -2,7 +2,7 @@
 title: '09. Frontend: Angular'
 description: ''
 published: true
-date: '2026-12-10T23:44:11.153Z'
+date: '2026-12-11T00:20:04.594Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-10T18:59:04.506Z'
@@ -10,7 +10,7 @@ dateCreated: '2026-12-10T18:59:04.506Z'
 
 # 09. Frontend: Angular
 
-## 09. Usar Angular como Framework del Frontend
+# 09. Usar Angular como Framework del Frontend
 Fecha: 2026-12-10   ·   Estado: Aceptado
 
 ## Contexto
