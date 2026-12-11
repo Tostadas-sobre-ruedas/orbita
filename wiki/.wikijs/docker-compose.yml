@@ -26,6 +26,12 @@ services:
       DB_PORT: 5432
       DB_USER: wikijs
       DB_NAME: wiki
+      # Git solo abre repositorios de su mismo usuario. El contenedor corre como node (uid 1000) y el
+      # dueño del monorepo montado depende de cada computadora (otro uid en Linux, Docker Desktop en
+      # Windows y Mac), así que se marca como seguro aquí, que sobrevive a recrear el contenedor.
+      GIT_CONFIG_COUNT: 1
+      GIT_CONFIG_KEY_0: safe.directory
+      GIT_CONFIG_VALUE_0: "*"
     ports:
       - "127.0.0.1:${WIKI_PORT:-3200}:3000"
     restart: unless-stopped

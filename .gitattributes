@@ -1,2 +1,6 @@
-*.sh  text eol=lf
-*.sql text eol=lf
+# Todo archivo de texto se guarda y se escribe con LF en cualquier sistema (Git detecta los binarios).
+# Wiki.js lee el monorepo desde un contenedor Linux: con CRLF en la copia de trabajo, su Git vería todos
+# los archivos modificados y no empujaría sus cambios.
+* text=auto eol=lf
+*.pdf binary
+*.png binary
