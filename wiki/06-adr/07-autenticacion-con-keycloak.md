@@ -1,16 +1,16 @@
 ---
-title: >-
-  07. Delegar la autenticación y gestión de identidades a Keycloak mediante
-  OAuth2 / OIDC
+title: '07. Autenticación: Keycloak'
 description: ''
 published: true
-date: '2026-12-10T07:30:00.000Z'
+date: '2026-12-11T00:19:48.956Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-10T04:12:00.000Z'
 ---
 
-# 07. Delegar la autenticación y gestión de identidades a Keycloak mediante OAuth2 / OIDC
+# 07. Autenticación: Keycloak
+
+# 07. Gestionar identidades con Keycloak y OAuth2/OIDC
 
 Fecha: 2026-12-10 · Estado: Aceptado
 
@@ -36,3 +36,15 @@ Desventajas:
 
 ## Cuando revisar esta decision
 → Revisar esta decisión si la organización adopta un directorio corporativo centralizado distinto (como Okta, Azure AD / Entra ID o Google Workspace SSO) al que Órbita deba federarse o migrar por política empresarial.
+
+## Matriz de decisión
+
+Puntuación de **1 (malo)** a **5 (excelente)** según las necesidades de Órbita (plataforma cerrada con control de roles por usuario, emisión de JWT para web/móvil y servicios backend, portabilidad local con Docker):
+
+| Criterio (peso) | Keycloak (OAuth2 / OIDC + JWT) | Autenticación propia en Spring Security | AWS Cognito |
+| :--- | :---: | :---: | :---: |
+| **Seguridad, estándares y gestión de roles/JWT (30%)** | 5 | 2 | 4 |
+| **Portabilidad local (Docker) y ausencia de vendor lock-in (25%)** | 5 | 5 | 2 |
+| **Menor carga de desarrollo de flujos críticos y flexibilidad (25%)** | 4 | 2 | 3 |
+| **Simplicidad operativa y ausencia de componente extra (20%)** | 3 | 4 | 4 |
+| **Puntuación ponderada** | **4,35** | **3,15** | **3,25** |

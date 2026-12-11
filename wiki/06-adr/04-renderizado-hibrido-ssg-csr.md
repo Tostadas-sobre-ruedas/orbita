@@ -1,17 +1,16 @@
 ---
-title: >-
-  04. Combinar SSG para la landing pública con CSR para login y vistas
-  privadas en Angular
+title: 04. Renderizado SSG y CSR
 description: ''
 published: true
-date: '2026-12-10T07:30:00.000Z'
+date: '2026-12-11T00:19:24.703Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-09T23:05:00.000Z'
 ---
 
-# 04. Combinar SSG para la landing pública con CSR para login y vistas privadas en Angular
+# 04. Renderizado SSG y CSR
 
+# 04. Combinar SSG para la landing pública con CSR para login y vistas privadas en Angular
 Fecha: 2026-12-09 · Estado: Aceptado
 
 ## Contexto
@@ -36,3 +35,15 @@ Desventajas:
 
 ## Cuando revisar esta decision
 → Revisar esta decisión si en el futuro se publica un catálogo abierto de cursos con contenido dinámico que necesite indexación SEO actualizada.
+
+## Matriz de decisión
+
+Puntuación de **1 (malo)** a **5 (excelente)** según las necesidades de Órbita (plataforma de acceso cerrado con vistas privadas interactivas y reutilizables, landing pública con buen rendimiento inicial y sin necesidad de servidor Node.js de renderizado):
+
+| Criterio (peso) | Renderizado híbrido Angular (SSG + CSR) | CSR en toda la aplicación | SSR en todo el sitio |
+| :--- | :---: | :---: | :---: |
+| **Rendimiento inicial de la landing pública (30%)** | 5 | 2 | 4 |
+| **Fluidez y reutilización en vistas privadas/móvil (30%)** | 5 | 5 | 3 |
+| **Simplicidad y bajo costo sin servidor SSR extra (25%)** | 4 | 5 | 2 |
+| **Adecuación al modelo de acceso cerrado sin SEO privado (15%)** | 5 | 4 | 2 |
+| **Puntuación ponderada** | **4,75** | **3,95** | **2,90** |
