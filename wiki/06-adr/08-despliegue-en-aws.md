@@ -2,7 +2,7 @@
 title: '08. Despliegue: AWS'
 description: ''
 published: true
-date: '2026-12-10T23:43:24.271Z'
+date: '2026-12-11T00:19:57.092Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-10T04:20:00.000Z'
@@ -10,7 +10,7 @@ dateCreated: '2026-12-10T04:20:00.000Z'
 
 # 08. Despliegue: AWS
 
-## 08. Desplegar Órbita en AWS utilizando contenedores gestionados y servicios administrados
+# 08. Desplegar Órbita en AWS utilizando contenedores gestionados y servicios administrados
 Fecha: 2026-12-10 · Estado: Aceptado
 
 ## Contexto
