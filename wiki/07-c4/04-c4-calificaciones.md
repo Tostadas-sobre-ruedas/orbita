@@ -2,7 +2,7 @@
 title: '04. C4: Calificaciones'
 description: ''
 published: true
-date: '2026-12-11T01:56:11.141Z'
+date: '2026-12-11T02:02:39.239Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-11T01:56:11.141Z'
