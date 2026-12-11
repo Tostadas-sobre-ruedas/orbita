@@ -14,7 +14,13 @@ docker compose up -d
 - **Usuario:** admin@orbita.local
 - **Contraseña:** admin1234
 
-El contenedor monta el monorepo (dos carpetas arriba de esta) en `/repos/orbita`, con escritura.
+El contenedor monta el monorepo (dos carpetas arriba de esta) en `/repos/orbita`, con escritura. Funciona igual en Linux, Windows y Mac, sin pasos previos: el compose marca el repositorio como seguro para Git (`safe.directory`), sea quien sea su dueño en cada computadora, y `.gitattributes` hace que todo archivo de texto se escriba con LF también en Windows, así que el Git del contenedor no ve cambios que no existen.
+
+En una copia clonada antes de este `.gitattributes`, reescribe una vez los archivos con LF, desde la raíz del monorepo y con la copia limpia (`git status` sin cambios: el `reset --hard` descarta lo que no tenga commit):
+
+```
+git rm -r --cached -q . && git reset -q --hard
+```
 
 Wiki.js lee de `main` y escribe en `main`. Para revisar otra rama antes de fusionarla, indícala en `WIKI_BRANCH` al levantar (vacía o sin indicar, es `main`):
 
