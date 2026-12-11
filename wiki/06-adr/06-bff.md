@@ -2,7 +2,7 @@
 title: 06. No Backend for Frontend (BFF)
 description: ''
 published: true
-date: '2026-12-10T23:49:41.398Z'
+date: '2026-12-11T00:19:41.001Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-09T23:15:00.000Z'
@@ -10,7 +10,7 @@ dateCreated: '2026-12-09T23:15:00.000Z'
 
 # 06. No Backend for Frontend (BFF)
 
-## 06. No implementar un Backend for Frontend (BFF)
+# 06. No implementar un Backend for Frontend (BFF)
 Fecha: 2026-12-09 · Estado: Aceptado
 
 ## Contexto
