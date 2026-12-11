@@ -7,9 +7,9 @@ tags: []
 editor: markdown
 dateCreated: '2026-12-10T20:50:07.623Z'
 ---
-
 # 03. C3: Componentes - Backend
 
+# 03. C3: Componentes - Backend
 Desglose interno del contenedor **Órbita Backend (Monolito Modular en Spring Boot)**, mostrando sus capas transversales de seguridad y mensajería, los cuatro módulos de negocio y sus integraciones con base de datos, Kafka, Keycloak y servicios externos.
 
 ::block-drawio{height="720" caption="Diagrama C4 Nivel 3 (Componentes) — Órbita Backend (Monolito Modular)"}
